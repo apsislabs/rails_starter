@@ -284,8 +284,8 @@ GEM
       oj (> 3.11.0, < 4.0.0)
     papers_please (0.1.7)
       terminal-table
-    parallel (2.3.0)
-    parallel_tests (5.9.0)
+    parallel (2.3.1)
+    parallel_tests (5.10.0)
       parallel
     parser (3.3.13.0)
       ast (~> 2.4.1)
